@@ -49,7 +49,7 @@ I enjoy developing AI-powered systems, multi-agent workflows, and Retrieval-Augm
 
 - **LinkedIn:** [Mohini Chauhan](https://www.linkedin.com/in/mohini-chauhan-65998a325/)
 - **GitHub:** [@mohini198](https://github.com/mohini198)
-- **Email:** chauhanmohini198@gmail.com
+- **Email:** dalnova346@gmail.com
 
 ---
 
